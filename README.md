@@ -17,7 +17,22 @@ As the **Data Analyst**, I processed the World Bank Global Findex Database (2011
 ## Project Walkthrough
 A complete HTML walkthrough of the analysis, including interactive dashboards and visual analytics, can be found in `Neural_Nomads_Walkthrough.html`.
 
-## Repository Contents
-- **Dashboards & Visualizations**: Screenshots and data from the financial inclusion dashboards.
-- **Data Source**: Analyzed datasets sourced from the World Bank Global Findex Database.
-- **Executive Summary**: Strategic imperative validated by mathematical proof.
+## Repository Structure & File Guide
+
+If you are a recruiter or technical reviewer, here is how to navigate this repository:
+
+### 1. The Project Walkthrough (Start Here)
+- **`Neural_Nomads_Walkthrough.html`**: Open this file in any web browser. It contains the complete, interactive presentation of the analysis, the business problem, methodologies used, and the dashboard screenshots.
+
+### 2. The Core Analysis
+- **`2025DatathonDatafest_NeuralNomads.xlsx`**: This is the primary analysis file. It contains the data crunching, pivot tables, calculated metrics, and the actual dashboard builds that powered the final insights.
+
+### 3. Source Data
+- **`GlobalFindexDatabase2025.xlsx` & `GlobalFIndex - SubSaharan Africa.xlsx`**: The raw World Bank Global Findex Database files used as the foundation for our analysis.
+- **`9781464822049.pdf`**: Official World Bank reference report used for context and validation.
+
+### 4. Extracted Dashboard Data
+- **`financial_inclusion_dashboard_data.csv`**, **`nigeria_dashboard_data.xlsx`**, **`voice_banking_dashboard_data.xlsx`**: Cleaned, isolated datasets extracted from the main analysis file to specifically power the interactive dashboards.
+
+### 5. Documentation
+- **`Executive Summary.docx`**: The formal written strategic imperative, validating the voice banking opportunity in Nigeria with mathematical proof.
